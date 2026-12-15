@@ -1,0 +1,18 @@
+# مخرجات التشغيل
+output/
+*.mp4
+*.wav
+*.mp3
+*.srt
+*.ass
+
+# أسرار ومفاتيح (عمرها ما تتضاف)
+.env
+.env.*
+
+# ملفات مؤقتة وكاش
+__pycache__/
+*.pyc
+voices/
+models/
+.DS_Store
